@@ -1,4 +1,4 @@
-# LLM Power Query
+# LLM Query (RAG)
 
 Ask questions about a long PDF and get an answer with the source passages and page numbers attached. Everything runs on your own machine, so no document ever leaves it.
 
